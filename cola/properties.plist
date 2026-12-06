@@ -20,10 +20,13 @@
          repo="mulle-dlfcn";
          url="https://github.com/mulle-core/mulle-dlfcn";
          user="mulle-core";
-      },
+      }
+   );
+   amalgamated =
+   (
       {
          description="A C library that may be linked into a C/C++ program to produce symbolic backtraces";
-         domain="github";
+         domain="clib";
          name="libbacktrace";
          repo="libbacktrace";
          url="https://github.com/mulle-core/libbacktrace";

@@ -3,11 +3,8 @@
 #### 👣 Stracktrace support for various OS
 
 The idea here is to have a unified library for stacktraces.
-It embeds a configure-free copy of
-[libbacktrace](https://github.com/ianlancetaylor/libbacktrace) for file:line
-symbolication on Linux, Android, macOS, BSD and Windows MinGW, and uses a
-DbgHelp backend for MSVC/clang-cl. The embedded libbacktrace is BSD-licensed
-and needs no separate install or configure step.
+It now defaults to [libbacktrace](https://github.com/ianlancetaylor/libbacktrace)`
+as the actual stacktrace implemntation.
 
 
 
@@ -108,7 +105,7 @@ and compile all the sources that were downloaded.
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-stacktrace and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-stacktrace and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -122,9 +119,6 @@ Install the requirements:
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
 | [mulle-dlfcn](https://github.com/mulle-core/mulle-dlfcn)             | ♿️ Shared library helper
-
-libbacktrace is bundled with mulle-stacktrace. There is no separate
-dependency, configure step or system installation.
 
 Download the latest [tar](https://github.com/mulle-core/mulle-stacktrace/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/mulle-core/mulle-stacktrace/archive/refs/tags/latest.zip) archive and unpack it.
 

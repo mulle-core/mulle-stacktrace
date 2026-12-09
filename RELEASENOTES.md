@@ -1,13 +1,21 @@
-### 0.6.0
+## 0.6.0
 
-feature: embed libbacktrace, no configure or external dependency
 
-* embedded a configure-free libbacktrace copy under `libbacktrace`, built as an OBJECT library and folded into mulle-stacktrace
-* file:line stacktraces on Linux, Android, macOS, BSD and Windows MinGW
-* added a DbgHelp backend for MSVC/clang-cl, so Windows works with either toolchain
-* prefixed all exported libbacktrace symbols with `mulle_` to avoid collisions
-* removed the libbacktrace dependency, craftinfo and configure step
-* fixed `mulle_stacktrace_count_frames` using an uninitialized context, made state creation race-safe, defined trimmed formatting (no address prefix, no startup frames) and stopped repeated libbacktrace errors from interleaving with the trace
+* a plain ``add_subdirectory()`` consumer that links the library privately can again find installed-style headers such as ``<mulle-core/mulle-core.h>``
+* whole-archive force-link propagation is now gated on CMake 3.30, so 3.24-3.29 no longer abort the generate step and older CMake falls back to a silent no-op
+
+
+
+* Explain that mulle-stacktrace now defaults to libbacktrace as its stacktrace backend
+* Point the install link at the current mulle-sde documentation site
+* Drop the note claiming libbacktrace is bundled with no separate dependency
+
+
+feature: support standalone builds of the embedded libbacktrace
+
+* libbacktrace can now be built as a top-level CMake project on its own
+* config and prefix headers are located in `mulle/` when sources are flattened by `clibmode=copy`
+
 
 ### 0.5.3
 

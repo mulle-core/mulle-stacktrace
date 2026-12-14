@@ -1,6 +1,7 @@
 ## 0.6.0
 
 
+
 * a plain ``add_subdirectory()`` consumer that links the library privately can again find installed-style headers such as ``<mulle-core/mulle-core.h>``
 * whole-archive force-link propagation is now gated on CMake 3.30, so 3.24-3.29 no longer abort the generate step and older CMake falls back to a silent no-op
 

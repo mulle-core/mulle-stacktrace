@@ -15,6 +15,12 @@ jobs:
         os: [ubuntu-latest, macos-latest]
 
     steps:
+      - name: Set MULLE_HOSTNAME
+        run: |
+          name="${GITHUB_REF##*/}"
+          MULLE_HOSTNAME="${MULLE_HOSTNAME:-ci-${name##*-}}"
+          echo "MULLE_HOSTNAME=${MULLE_HOSTNAME}" >> $GITHUB_ENV
+
       - name: Add to path
         run: echo "$HOME/bin" >> "$GITHUB_PATH"
 

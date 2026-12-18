@@ -100,7 +100,7 @@ static int   _trim_arse_fat( char *s)
 
 //
 // it gives /lib64/ld-linux-x86-64.so.2(+0x10ca) [0x7ffff7fd40ca]
-// or  /home/src/../libMulleObjC-standalone.so(_mulle_objc_universe_crunch+0x176) [0x7ffff7f6fa5c]
+// or  /usr/local/lib/libMulleObjC-standalone.so(_mulle_objc_universe_crunch+0x176) [0x7ffff7f6fa5c]
 static char   *_trim_belly_fat( char *s)
 {
    char   *hex;

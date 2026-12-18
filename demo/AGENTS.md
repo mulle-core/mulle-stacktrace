@@ -79,7 +79,7 @@ Follow these steps:
    ```
 
 To locate `mulle-container`, check if it belongs to `mulle-c` in the path
-`/home/src/srcO/mulle-c`.
+`~/mulle-c`.
 
 ---
 
